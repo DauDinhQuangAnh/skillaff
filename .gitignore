@@ -1,0 +1,7 @@
+# Local machine config (folder paths) - created on first run
+config.json
+
+# Generated outputs
+*.mp4
+frames/
+*_frames/
